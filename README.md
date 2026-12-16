@@ -687,6 +687,11 @@ This repository accompanies our survey, [**A Comprehensive Survey on World Model
 
 ## Decision-Coupled / Global / Token Feature Sequence
 ### 2026
+- :robot: **WM4VLA**: Real-Time VLAs with World Model Foresight.
+**[AAAI'27]**
+[[Paper](https://arxiv.org/abs/2612.17132)]
+[[Project Page](https://wm4vla.github.io/)]
+[[Code](https://github.com/ky-ji/WM4VLA)]
 
 - :robot: **UNITAS**: A 3D-Native World Action Model for Embodied Manipulation.
 **[arXiv'26]**
