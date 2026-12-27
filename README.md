@@ -288,6 +288,10 @@ This repository accompanies our survey, [**A Comprehensive Survey on World Model
 [[Project Page](https://vagen-ai.github.io/)]
 [[Code](https://github.com/mll-lab-nu/VAGEN)]
 
+- :robot: **WALL-E**: World Alignment by Neurosymbolic Learning Improves World Model-Based LLM Agents.
+**[NeurIPS'25]**
+[[Paper](https://arxiv.org/abs/2504.15785)]
+
 - :robot: **EgoAgent**: A Joint Predictive Agent Model in Egocentric Worlds.
 **[ICCV'25]**
 [[Paper](https://arxiv.org/abs/2502.05857)]
